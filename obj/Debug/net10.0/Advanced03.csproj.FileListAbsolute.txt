@@ -1,0 +1,14 @@
+C:\Users\PC\source\repos\Advanced03\Advanced03\bin\Debug\net10.0\Advanced03.exe
+C:\Users\PC\source\repos\Advanced03\Advanced03\bin\Debug\net10.0\Advanced03.deps.json
+C:\Users\PC\source\repos\Advanced03\Advanced03\bin\Debug\net10.0\Advanced03.runtimeconfig.json
+C:\Users\PC\source\repos\Advanced03\Advanced03\bin\Debug\net10.0\Advanced03.dll
+C:\Users\PC\source\repos\Advanced03\Advanced03\bin\Debug\net10.0\Advanced03.pdb
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\Advanced03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\Advanced03.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\Advanced03.AssemblyInfo.cs
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\Advanced03.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\Advanced03.dll
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\refint\Advanced03.dll
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\Advanced03.pdb
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\Advanced03.genruntimeconfig.cache
+C:\Users\PC\source\repos\Advanced03\Advanced03\obj\Debug\net10.0\ref\Advanced03.dll
